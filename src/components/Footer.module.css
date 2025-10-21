@@ -1,0 +1,10 @@
+.footer {
+  background-color: rgb(95, 170, 255);
+}
+
+.footerContent {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 70px;
+}

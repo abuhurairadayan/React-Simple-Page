@@ -1,0 +1,35 @@
+.header {
+  background-color: rgb(95, 170, 255);
+  position: sticky;
+  top: 0px;
+  z-index: 1000;
+}
+
+.navbarContainer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 70px;
+}
+
+.navlinks {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  list-style-type: none;
+}
+
+.navlinks li {
+  font-size: 1.2rem;
+}
+
+.navlinks li:hover {
+  color: rgb(115, 255, 0);
+  cursor: pointer;
+}
+
+.logo {
+  font-size: 2rem;
+}
+
+
